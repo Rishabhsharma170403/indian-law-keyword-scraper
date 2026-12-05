@@ -84,8 +84,8 @@ if check:
 
         keywords_found = extract_keywords(page_text)
 
-       if keywords_found:
-    output = ", ".join(f"'{kw}'" for kw in keywords_found)
-    st.code(output)
-else:
-    st.code("No ILKEY found in this page")
+        if keywords_found:
+            output = ", ".join(f"'{kw}'" for kw in keywords_found)
+            st.code(output)
+        else:
+            st.code("No ILKEY found in this page")
